@@ -6,3 +6,6 @@ Algo è un ragazzo pragmatico e intraprendente, segnato dalla perdita della sua 
 
 ## Generale Null
 Il generale Null è un comandante imponente ma dalle capacità discutibili, noto per il suo atteggiamento arrogante e la sua cieca obbedienza a The Corruptor. Sebbene il suo aspetto incuta timore, la sua strategia è spesso confusa e i suoi attacchi, pur devastanti, mancano di precisione.
+
+## The Corruptor
+The Corruptor è un’entità misteriosa e malvagia, proveniente dagli angoli più remoti del cyberspazio. È una forza astratta, capace di corrompere dati, sabotare sistemi e alterare la logica che regola Byteland. Invisibile ma onnipresente, agisce attraverso bug, glitch e generali corrotti, creando caos ovunque si diffonda. Nessuno conosce la sua vera natura o le sue origini, ma il suo obiettivo è chiaro: distruggere l’armonia tra Code e Data e instaurare un regno di disordine assoluto.
